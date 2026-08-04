@@ -1,0 +1,10 @@
+Best Model: Logistic Regression
+Test Accuracy: 100.0000%
+
+Class                     Precision  Recall     F1-Score   Support   
+----------------------------------------------------------------------
+Account Management        1.0000     1.0000     1.0000     58        
+Billing & Payments        1.0000     1.0000     1.0000     97        
+General Inquiry           1.0000     1.0000     1.0000     67        
+Shipping & Delivery       1.0000     1.0000     1.0000     77        
+Technical Support         1.0000     1.0000     1.0000     87        
